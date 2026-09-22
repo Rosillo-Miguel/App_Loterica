@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MenuActivity">
+
+    <Button
+        android:id="@+id/bttMega"
+        android:layout_width="320dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="82dp"
+        android:text="Mega-Sena"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/bttMania"
+        android:layout_width="320dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="56dp"
+        android:text="Loto-Mania"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.505"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/bttMega" />
+
+
+    <Button
+        android:id="@+id/bttFacil"
+        android:layout_width="320dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="56dp"
+        android:text="Loto-Facil"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.505"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/bttMania" />
+
+    <Button
+        android:id="@+id/bttQuina"
+        android:layout_width="320dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="56dp"
+        android:text="Quina"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.505"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/bttFacil" />
+
+    <Button
+        android:id="@+id/bttSair"
+        android:layout_width="320dp"
+        android:layout_height="48dp"
+        android:layout_marginBottom="60dp"
+        android:text="Sair"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.505"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

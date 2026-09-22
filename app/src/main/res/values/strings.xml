@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">App_Loterica</string>
+    <string name="label_quantos_nrs_jogar">Quantos números vai jogar?</string>
+    <string name="label_quantos_jogos_vai_jogar">Quantos jogos vai jogar?</string>
+    <string name="hint_ex_1">ex: 1</string>
+    <string name="min_6_max_20">min 6 - max 20</string>
+</resources>
